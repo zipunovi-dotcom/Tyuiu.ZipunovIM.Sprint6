@@ -1,0 +1,108 @@
+{
+  "version": 4,
+  "targets": {
+    "net8.0-windows": {
+      "Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib/1.0.0": {
+      "type": "project",
+      "path": "../Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib/Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib.csproj",
+      "msbuildProject": "../Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib/Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows": [
+      "Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\123\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\123\\source\\repos\\Tyuiu.ZipunovIM.Sprint6\\Tyuiu.ZipunovIM.Sprint6.Task7.V19\\Tyuiu.ZipunovIM.Sprint6.Task7.V19.csproj",
+      "projectName": "Tyuiu.ZipunovIM.Sprint6.Task7.V19",
+      "projectPath": "C:\\Users\\123\\source\\repos\\Tyuiu.ZipunovIM.Sprint6\\Tyuiu.ZipunovIM.Sprint6.Task7.V19\\Tyuiu.ZipunovIM.Sprint6.Task7.V19.csproj",
+      "packagesPath": "C:\\Users\\123\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\123\\source\\repos\\Tyuiu.ZipunovIM.Sprint6\\Tyuiu.ZipunovIM.Sprint6.Task7.V19\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\123\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\123\\source\\repos\\Tyuiu.ZipunovIM.Sprint6\\Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib\\Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib.csproj": {
+              "projectPath": "C:\\Users\\123\\source\\repos\\Tyuiu.ZipunovIM.Sprint6\\Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib\\Tyuiu.ZipunovIM.Sprint6.Task7.V19.Lib.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.400"
+    },
+    "frameworks": {
+      "net8.0-windows": {
+        "framework": "net8.0-windows7.0",
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
